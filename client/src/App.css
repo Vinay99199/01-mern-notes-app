@@ -1,0 +1,44 @@
+.Page-layout{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height:100vh;
+  padding:30px;
+}
+
+h1{
+  color: rgb(255, 0, 0);
+  margin: 5px;
+}
+
+.search-box{
+    width: 320px;
+    padding: 10px 15px;
+    margin: 20px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.search-box:focus{
+    border-color: #28a745;
+    box-shadow: 0 0 5px rgba(40,167,69,0.3);
+}
+
+.empty-state{
+    text-align:center;
+    margin-top:30px;
+    color:#666;
+}
+
+.empty-state h2{
+    margin-bottom:10px;
+}
+
+.empty-state p{
+    font-size:16px;
+}

@@ -1,0 +1,50 @@
+.note-card{
+    width:320px;
+    background:#fff;
+    padding:10px;
+    margin:15px 0;
+    text-align: center;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.15);
+}
+
+.note-card h3{
+    margin-top: 1px;
+    margin-bottom:15px;
+}
+
+.note-card p{
+    margin-bottom:25px;
+    color:#555;
+}
+
+.button-group{
+    display:flex;
+    gap:10px;
+}
+
+.edit-btn,
+.delete-btn{
+    border:none;
+    padding:8px 16px;
+    border-radius:5px;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.edit-btn{
+    background:#28a745;
+}
+
+.edit-btn:hover{
+    background:#218838;
+}
+
+.delete-btn{
+    background:#dc3545;
+}
+
+.delete-btn:hover{
+    background:#c82333;
+}

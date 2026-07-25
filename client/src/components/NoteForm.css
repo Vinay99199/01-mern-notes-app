@@ -1,0 +1,39 @@
+.Form{
+    background:#fff;
+    width:350px;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    gap:5px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.15);
+}
+
+.Form input,
+.Form textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size: 14px;
+    box-sizing:border-box;
+}
+
+.Form input:focus,
+.Form textarea:focus{
+    outline: none;
+    border-color: #28a745;
+    box-shadow: 0 0 5px rgba(40,167,69,0.3);
+} 
+.Form button{
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    color:white;
+    background:#28a745;
+}
+
+.cancel-btn{
+    background:#dc3545;
+}
